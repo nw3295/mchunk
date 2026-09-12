@@ -48,4 +48,4 @@ The tests cover heading detection, chunk limits, UTF-8 boundaries, and JSONL out
 
 ## Notes
 
-The chunker is intentionally simple. It does not understand setext headings, front matter, fenced code block context, or links that span chunks.
+The chunker is intentionally simple. It does not understand setext headings, front matter, fenced code block context, or links that span chunks. If your files start with YAML front matter, the first chunk will include it as preamble text.
